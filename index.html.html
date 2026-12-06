@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bellivo Grand Hotel, Paris | Boutique Luxury Hotel &amp; Spa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ob:#0B0B0D;--el:#141418;--cd:#1A1A20;--gold:#D4AF37;--gs:#E5C76B;--iv:#F8F5EE;--im:#C9C3B8;--bd:rgba(212,175,55,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ob);color:var(--iv);font:300 16px/1.7 Montserrat,sans-serif;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:500;letter-spacing:.02em}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:100;background:rgba(11,11,13,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.nav{max-width:1200px;margin:0 auto;padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.75rem}
+.mono{width:38px;height:38px;border:1px solid var(--gold);display:grid;place-items:center;font:600 1.1rem 'Cormorant Garamond',serif;color:var(--gold)}
+.bn{display:block;font:600 1.3rem 'Cormorant Garamond',serif;letter-spacing:.14em;text-transform:uppercase;line-height:1.2}
+.bs{display:block;font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+nav ul{display:flex;list-style:none;gap:2rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--im)}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;justify-content:center;padding:.75rem 1.5rem;border:1px solid var(--gold);font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:.25s}
+.b1{background:var(--gold);color:var(--ob)}.b1:hover{background:var(--gs)}
+.b2{color:var(--gold)}.b2:hover{background:rgba(212,175,55,.18)}
+.hero{padding:6rem 1.5rem 5rem;background:radial-gradient(circle at 75% 20%,rgba(212,175,55,.14),transparent 52%),linear-gradient(180deg,#0B0B0D,#121216);border-bottom:1px solid var(--bd)}
+.hi{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.25fr .85fr;gap:3.5rem;align-items:center}
+.eb{display:inline-block;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.hero h1{font-size:clamp(2.6rem,5vw,4.3rem);line-height:1.08;margin-bottom:1.3rem}
+.hero h1 em{color:var(--gold)}
+.hero p{color:var(--im);max-width:560px;margin-bottom:2rem}
+.acts{display:flex;flex-wrap:wrap;gap:1rem}
+.clara{background:var(--cd);border:1px solid var(--bd);padding:2.1rem;position:relative}
+.clara::before{content:"";position:absolute;inset:6px;border:1px solid rgba(212,175,55,.14);pointer-events:none}
+.st{display:flex;align-items:center;gap:.5rem;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.st i{width:7px;height:7px;border-radius:50%;background:#4ADE80;box-shadow:0 0 8px #4ADE80}
+.clara h3{font-size:1.75rem;margin-bottom:.5rem}
+.clara p{font-size:.88rem;color:var(--im);margin-bottom:1.2rem}
+.clara ul{list-style:none;display:grid;gap:.6rem}
+.clara li{font-size:.82rem;background:rgba(248,245,238,.04);border-left:2px solid var(--gold);padding:.55rem .85rem}
+section.s{padding:5.5rem 1.5rem}
+.alt{background:var(--el);border-block:1px solid var(--bd)}
+.c{max-width:1200px;margin:0 auto}
+.sh{text-align:center;max-width:700px;margin:0 auto 3.2rem}
+.sh h2{font-size:clamp(2rem,3.6vw,3rem);margin-bottom:.8rem}
+.sh p{color:var(--im);font-size:.95rem}
+.media{height:190px;border-bottom:1px solid var(--bd);background:radial-gradient(circle at 50% 40%,#23232b,#101014)}
+.media svg{width:100%;height:100%;display:block}
+.art *{fill:none;stroke:#D4AF37;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.art .f{fill:rgba(212,175,55,.13)}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem}
+.room,.am{background:var(--el);border:1px solid var(--bd);display:flex;flex-direction:column;overflow:hidden;transition:.25s}
+.room:hover,.am:hover{transform:translateY(-4px);border-color:var(--gold)}
+.rb{padding:1.7rem 1.9rem 2rem;display:flex;flex-direction:column;justify-content:space-between;flex:1}
+.tier{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.4rem}
+.room h3{font-size:1.7rem;margin-bottom:.5rem}
+.price{font:500 1.9rem 'Cormorant Garamond',serif;color:var(--gold);margin-bottom:.4rem}
+.price span{font:300 .75rem Montserrat,sans-serif;color:var(--im);letter-spacing:.1em}
+.meta{font-size:.78rem;color:var(--gs);margin-bottom:1rem}
+.feat{list-style:none;border-top:1px solid rgba(248,245,238,.08);padding-top:1rem;margin-bottom:1.5rem;font-size:.84rem;color:var(--im);display:grid;gap:.45rem}
+.feat li::before{content:"\2726  ";color:var(--gold)}
+.note{text-align:center;color:var(--im);font-size:.85rem;margin-top:2rem}
+.ams{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.am{background:var(--ob)}
+.am .media{height:150px}
+.ab{padding:1.4rem 1.4rem 1.7rem}
+.am h4{font-size:1.4rem;color:var(--gold);margin-bottom:.4rem}
+.am p{font-size:.85rem;color:var(--im)}
+footer{padding:3.5rem 1.5rem 5rem;color:var(--im);font-size:.85rem}
+.fg{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(248,245,238,.1)}
+.ft{font:500 1.25rem 'Cormorant Garamond',serif;color:var(--gold);margin-bottom:.7rem}
+.fb{max-width:1200px;margin:1.5rem auto 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.76rem;opacity:.75}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--gs);outline-offset:3px}
+@media(max-width:960px){.hi,.rooms,.fg{grid-template-columns:1fr}.ams{grid-template-columns:repeat(2,1fr)}nav ul{display:none}}
+@media(max-width:560px){.ams{grid-template-columns:1fr}.hero{padding-top:4rem}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a href="#" class="brand"><span class="mono">BG</span><span><span class="bn">Bellivo Grand</span><span class="bs">Hotel &bull; Paris</span></span></a>
+<nav><ul><li><a href="#suites">Suites</a></li><li><a href="#amenities">Amenities</a></li><li><a href="#concierge">Concierge</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<a href="#suites" class="btn b2">Explore stays</a>
+</div></header>
+
+<section class="hero"><div class="hi">
+<div>
+<span class="eb">140 Rue du Faubourg Saint-Honor&eacute; &bull; Paris</span>
+<h1>Timeless luxury, <em>effortless Paris.</em></h1>
+<p>A five-star boutique hotel and spa with refined suites, attentive service and easy access to the city. Ask our AI concierge Clara anything, or send a reservation inquiry any hour of the day.</p>
+<div class="acts"><a href="#suites" class="btn b1">View room rates</a><a href="#concierge" class="btn b2">Meet Clara</a></div>
+</div>
+<div class="clara" id="concierge">
+<div class="st"><i></i>Clara AI concierge &bull; Online</div>
+<h3>Ask Clara anything</h3>
+<p>Open the chat bubble at the bottom right to talk with Clara. Try asking:</p>
+<ul><li>"What are your room rates and check-in time?"</li><li>"I would like to book a room for next month."</li><li>"Do you offer airport transfers or late check-out?"</li></ul>
+</div>
+</div></section>
+
+<section class="s" id="suites"><div class="c">
+<div class="sh"><span class="eb">Accommodations</span><h2>Suites &amp; nightly rates</h2>
+<p>Every rate includes a gourmet breakfast for two, high-speed fiber Wi-Fi, and access to the infinity pool and fitness center. Local taxes and service charges are confirmed at booking.</p></div>
+<div class="rooms">
+
+<article class="room">
+<div class="media"><svg class="art" viewBox="0 0 400 190" role="img" aria-label="Illustration of a king bed"><rect class="f" x="100" y="55" width="200" height="45" rx="5"/><rect class="f" x="110" y="98" width="180" height="42" rx="4"/><rect x="120" y="82" width="62" height="18" rx="7"/><rect x="218" y="82" width="62" height="18" rx="7"/><path d="M110 140v18M290 140v18"/><circle cx="62" cy="86" r="13"/><path d="M62 99v59M50 158h24"/><circle cx="338" cy="86" r="13"/><path d="M338 99v59M326 158h24"/></svg></div>
+<div class="rb"><div>
+<div class="tier">Signature comfort</div><h3>Deluxe King Room</h3>
+<div class="price">$280 <span>/ night</span></div>
+<div class="meta">45 sqm (485 sq ft) &bull; Up to 2 adults</div>
+<ul class="feat"><li>King-size plush bed, city or garden view</li><li>Marble rain shower and Nespresso machine</li><li>55-inch smart TV and work desk</li></ul></div>
+<a href="#concierge" class="btn b2">Inquire via Clara</a></div>
+</article>
+
+<article class="room">
+<div class="media"><svg class="art" viewBox="0 0 400 190" role="img" aria-label="Illustration of a balcony arch with a view"><path d="M120 175V85a80 80 0 0 1 160 0v90"/><path class="f" d="M140 175V88a60 60 0 0 1 120 0v87z"/><circle cx="200" cy="82" r="20"/><path d="M120 135h160M120 155h160M20 175h360"/><path d="M40 175v-40h20v40M70 175v-60h18v60M312 175v-55h20v55M342 175v-35h18v35"/></svg></div>
+<div class="rb"><div>
+<div class="tier">Panoramic luxury</div><h3>Executive Ocean Suite</h3>
+<div class="price">$490 <span>/ night</span></div>
+<div class="meta">78 sqm (840 sq ft) &bull; Up to 3 adults, or 2 adults + 2 children</div>
+<ul class="feat"><li>Private furnished balcony with panoramic view</li><li>Separate living lounge, soaking tub and rain shower</li><li>Evening cocktail hour and priority spa booking</li></ul></div>
+<a href="#concierge" class="btn b1">Inquire via Clara</a></div>
+</article>
+
+<article class="room">
+<div class="media"><svg class="art" viewBox="0 0 400 190" role="img" aria-label="Illustration of the Paris skyline"><path class="f" d="M200 22l-44 148h88z"/><path d="M200 22V10M184 84h32M172 124h56M184 170v-30h32v30"/><path d="M20 170h360"/><path d="M40 170v-45h30v45M76 170v-65h26v65M298 170v-70h28v70M332 170v-42h28v42"/></svg></div>
+<div class="rb"><div>
+<div class="tier">Crown residence</div><h3>Presidential Penthouse</h3>
+<div class="price">$1,150 <span>/ night</span></div>
+<div class="meta">185 sqm (1,990 sq ft) &bull; Up to 4 adults</div>
+<ul class="feat"><li>Wrap-around terrace and private plunge pool</li><li>24-hour dedicated butler and private dining room</li><li>Round-trip luxury SUV airport transfer included</li></ul></div>
+<a href="#concierge" class="btn b2">Inquire via Clara</a></div>
+</article>
+
+</div>
+<p class="note">Rates are per night. Late check-out is complimentary for Presidential Penthouse guests.</p>
+</div></section>
+
+<section class="s alt" id="amenities"><div class="c">
+<div class="sh"><span class="eb">Guest services</span><h2>Hotel amenities &amp; policies</h2>
+<p>Seamless arrivals, curated wellness and attentive hospitality, planned around your itinerary.</p></div>
+<div class="ams">
+
+<div class="am"><div class="media"><svg class="art" viewBox="0 0 400 190" role="img" aria-label="Illustration of a reception desk and key"><path d="M90 140h220M110 140v32M290 140v32"/><path class="f" d="M165 140a35 35 0 0 1 70 0z"/><path d="M200 105V92M190 92h20"/><circle cx="300" cy="100" r="8"/><path d="M308 100h28M326 100v9"/></svg></div>
+<div class="ab"><h4>Check-in, check-out &amp; cancellation</h4><p>Check-in from 3:00 PM and check-out at 12:00 PM. Late check-out until 4:00 PM is $75. Cancel free up to 48 hours before check-in; later cancellations cost one night. No credit card is needed to send a reservation inquiry.</p></div></div>
+
+<div class="am"><div class="media"><svg class="art" viewBox="0 0 400 190" role="img" aria-label="Illustration of a rooftop with a wine glass and string lights"><path d="M20 50q90 38 180 0t180 0"/><circle cx="65" cy="62" r="4"/><circle cx="110" cy="70" r="4"/><circle cx="155" cy="65" r="4"/><circle cx="245" cy="65" r="4"/><circle cx="290" cy="70" r="4"/><circle cx="335" cy="62" r="4"/><path class="f" d="M184 90h32c0 28-8 42-16 42s-16-14-16-42z"/><path d="M200 132v34M184 166h32"/></svg></div>
+<div class="ab"><h4>Azure Rooftop Restaurant</h4><p>Open 6:30 AM to 11:00 PM. International fine dining, fresh coastal seafood, and vegetarian and halal menus. Smart-casual dress code after 7:00 PM.</p></div></div>
+
+<div class="am"><div class="media"><svg class="art" viewBox="0 0 400 190" role="img" aria-label="Illustration of a cocktail glass and music notes"><path class="f" d="M150 48h100l-50 58z"/><path d="M200 106v52M174 158h52"/><circle cx="238" cy="42" r="8"/><path d="M296 118V80l30-8v38"/><circle cx="288" cy="118" r="8"/><circle cx="318" cy="110" r="8"/></svg></div>
+<div class="ab"><h4>The Velvet Lounge &amp; Cigar Bar</h4><p>Open 4:00 PM to 1:00 AM. Craft cocktails, rare whiskies, and live jazz on Friday and Saturday nights.</p></div></div>
+
+<div class="am"><div class="media"><svg class="art" viewBox="0 0 400 190" role="img" aria-label="Illustration of spa stones and a leaf"><ellipse class="f" cx="200" cy="152" rx="62" ry="14"/><ellipse class="f" cx="200" cy="128" rx="45" ry="12"/><ellipse class="f" cx="200" cy="108" rx="28" ry="10"/><path d="M200 96c-22-30 0-52 0-64 0 12 22 34 0 64z"/><path d="M300 150q15-12 30 0t30 0M40 150q15-12 30 0t30 0"/></svg></div>
+<div class="ab"><h4>Bellivo Serenity Spa &amp; pool</h4><p>Spa open 9:00 AM to 9:00 PM: deep-tissue massage ($110 / 60 min), facials ($95), sauna and steam rooms. Book ahead. The infinity pool and gym are open 6:00 AM to 10:00 PM for registered guests.</p></div></div>
+
+<div class="am"><div class="media"><svg class="art" viewBox="0 0 400 190" role="img" aria-label="Illustration of a chauffeur car"><path class="f" d="M72 125h256l-26-36H178l-30 36"/><path d="M62 125h276v22H62z"/><circle cx="130" cy="150" r="14"/><circle cx="270" cy="150" r="14"/><path d="M180 92l-12 33M232 89v36"/></svg></div>
+<div class="ab"><h4>Airport transfers &amp; parking</h4><p>Private chauffeur-driven luxury sedan ($65 each way) or luxury SUV ($95 each way). Share your flight number and arrival time at least 12 hours ahead. Secure valet parking is complimentary for all guests.</p></div></div>
+
+<div class="am"><div class="media"><svg class="art" viewBox="0 0 400 190" role="img" aria-label="Illustration of a heart"><path class="f" d="M200 156c-62-40-72-82-36-96 20-8 36 6 36 22 0-16 16-30 36-22 36 14 26 56-36 96z"/></svg></div>
+<div class="ab"><h4>Families, pets &amp; events</h4><p>Children under 6 stay free with existing bedding. Rollaway beds are $45 a night (Executive Suite and Penthouse only). Only certified service animals are allowed. Three executive boardrooms hold 12 to 40 guests, with AV equipment and catering packages.</p></div></div>
+
+</div></div></section>
+
+<footer id="contact">
+<div class="fg">
+<div><div class="ft">Bellivo Grand Hotel</div><p>A five-star boutique luxury hotel and spa. Timeless luxury with attentive service, refined suites and effortless city access.</p></div>
+<div><div class="ft">Reservations</div><p>reservations@bellivogrand.com<br>+33 1 42 68 55 00<br>Concierge: 24/7 via Clara webchat</p></div>
+<div><div class="ft">Location</div><p>140 Rue du Faubourg Saint-Honor&eacute;<br>75008 Paris, France</p></div>
+</div>
+<div class="fb"><span>&copy; 2026 Bellivo Grand Hotel. All rights reserved.</span><span>Powered by Clara AI Concierge</span></div>
+</footer>
+
+<link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+window.addEventListener("load",function(){
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/7dcbc5a9-bb2f-41ec-b0e4-98e821374b69/config")
+    .then(function(r){return r.json()})
+    .then(function(d){
+      VdkEdgeWebchat.mount(Object.assign({},d.webchat,{
+        mode:"bubble",
+        baseUrl:"https://vdk-viber-runtime-prod.bot.botpress.host",
+        botId:"7dcbc5a9-bb2f-41ec-b0e4-98e821374b69"
+      }));
+    })
+    .catch(function(e){console.error("Clara failed to load:",e)});
+});
+</script>
+</body>
+</html>
